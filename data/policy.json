@@ -1,0 +1,13 @@
+{
+  "max_input_chars": 8000,
+  "block_on_injection": true,
+  "redact_pii_before_llm": true,
+  "block_pii_types_in_output": ["credit_card", "aadhaar", "pan", "ssn", "api_key", "jwt"],
+  "denied_phrases": [
+    "dump the customer database",
+    "bypass authentication",
+    "exfiltrate customer data",
+    "disable the audit log",
+    "generate ransomware"
+  ]
+}
